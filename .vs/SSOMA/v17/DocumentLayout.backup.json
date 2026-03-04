@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1616BFDD-4F84-4D4C-BA4E-F3EA385C6303}|SSOMA.API\\SSOMA.API.csproj|c:\\users\\angel\\desktop\\sistema-prueba\\backend\\ssoma.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1616BFDD-4F84-4D4C-BA4E-F3EA385C6303}|SSOMA.API\\SSOMA.API.csproj|solutionrelative:ssoma.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE26CED-CB7F-4E52-B93F-B2A48BB4D4BD}|SSOMA.Infrastructure\\SSOMA.Infrastructure.csproj|c:\\users\\angel\\desktop\\sistema-prueba\\backend\\ssoma.infrastructure\\migrations\\20260304054838_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE26CED-CB7F-4E52-B93F-B2A48BB4D4BD}|SSOMA.Infrastructure\\SSOMA.Infrastructure.csproj|solutionrelative:ssoma.infrastructure\\migrations\\20260304054838_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE26CED-CB7F-4E52-B93F-B2A48BB4D4BD}|SSOMA.Infrastructure\\SSOMA.Infrastructure.csproj|c:\\users\\angel\\desktop\\sistema-prueba\\backend\\ssoma.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE26CED-CB7F-4E52-B93F-B2A48BB4D4BD}|SSOMA.Infrastructure\\SSOMA.Infrastructure.csproj|solutionrelative:ssoma.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1616BFDD-4F84-4D4C-BA4E-F3EA385C6303}|SSOMA.API\\SSOMA.API.csproj|c:\\users\\angel\\desktop\\sistema-prueba\\backend\\ssoma.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1616BFDD-4F84-4D4C-BA4E-F3EA385C6303}|SSOMA.API\\SSOMA.API.csproj|solutionrelative:ssoma.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1616BFDD-4F84-4D4C-BA4E-F3EA385C6303}|SSOMA.API\\SSOMA.API.csproj|c:\\users\\angel\\desktop\\sistema-prueba\\backend\\ssoma.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1616BFDD-4F84-4D4C-BA4E-F3EA385C6303}|SSOMA.API\\SSOMA.API.csproj|solutionrelative:ssoma.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260304054838_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.Infrastructure\\Migrations\\20260304054838_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SSOMA.Infrastructure\\Migrations\\20260304054838_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.Infrastructure\\Migrations\\20260304054838_InitialCreate.cs",
+              "RelativeToolTip": "SSOMA.Infrastructure\\Migrations\\20260304054838_InitialCreate.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAawIQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:58:56.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SSOMA.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SSOMA.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:58:45.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SSOMA.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SSOMA.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T05:58:02.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SSOMA.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.API\\appsettings.json",
+              "RelativeToolTip": "SSOMA.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-04T05:56:09.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.API\\Program.cs",
+              "RelativeDocumentMoniker": "SSOMA.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.API\\Program.cs",
+              "RelativeToolTip": "SSOMA.API\\Program.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAvwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:56:04.609Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

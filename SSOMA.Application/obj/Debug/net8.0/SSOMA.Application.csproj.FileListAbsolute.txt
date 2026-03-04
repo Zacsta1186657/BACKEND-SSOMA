@@ -1,0 +1,15 @@
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Application.csproj.AssemblyReference.cache
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Application.AssemblyInfoInputs.cache
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Application.AssemblyInfo.cs
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Application.csproj.CoreCompileInputs.cache
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\bin\Debug\net8.0\SSOMA.Application.deps.json
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\bin\Debug\net8.0\SSOMA.Application.dll
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\bin\Debug\net8.0\SSOMA.Application.pdb
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\bin\Debug\net8.0\SSOMA.Domain.dll
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\bin\Debug\net8.0\SSOMA.Domain.pdb
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Ap.C3A8C82D.Up2Date
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Application.dll
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\refint\SSOMA.Application.dll
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\SSOMA.Application.pdb
+C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Application\obj\Debug\net8.0\ref\SSOMA.Application.dll
