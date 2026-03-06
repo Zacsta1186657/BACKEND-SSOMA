@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "5SvbHybOnHM=",
+  "dgSpecHash": "mEsh7lkeaXQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Angel\\Desktop\\SISTEMA-PRUEBA\\BACKEND\\SSOMA.Domain\\SSOMA.Domain.csproj",
+  "projectFilePath": "C:\\Users\\tiass\\OneDrive\\Desktop\\SISTEMA-SSOMA\\BACKEND-SSOMA\\SSOMA.Domain\\SSOMA.Domain.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\Angel\\.nuget\\packages\\microsoft.openapi\\1.6.14\\microsoft.openapi.1.6.14.nupkg.sha512",
-    "C:\\Users\\Angel\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.9.0\\swashbuckle.aspnetcore.swagger.6.9.0.nupkg.sha512"
+    "C:\\Users\\tiass\\.nuget\\packages\\microsoft.openapi\\1.6.14\\microsoft.openapi.1.6.14.nupkg.sha512",
+    "C:\\Users\\tiass\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.9.0\\swashbuckle.aspnetcore.swagger.6.9.0.nupkg.sha512"
   ],
   "logs": []
 }

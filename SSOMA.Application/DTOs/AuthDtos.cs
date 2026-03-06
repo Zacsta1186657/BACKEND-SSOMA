@@ -7,5 +7,7 @@ public record LoginResponseDto(
     string Username,
     string Perfil,
     string Persona,
-    string Token
+    string Token,
+    List<string> Modulos,
+    string PaginaInicio
 );

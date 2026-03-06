@@ -10,4 +10,5 @@ public interface IPersonaRepository
     Task<Persona> CreateAsync(Persona persona);
     Task<Persona> UpdateAsync(Persona persona);
     Task DeleteAsync(int id);
+    Task UpdateOperacionesAsync(int personaId, List<int> operacionIds);
 }

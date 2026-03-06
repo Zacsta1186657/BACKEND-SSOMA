@@ -8,6 +8,19 @@ public record PersonaDto(
     string Email,
     string? Telefono,
     string? Cargo,
+    bool Activo,
+    List<OperacionSimpleDto> Operaciones
+);
+
+/// <summary>Versión sin operaciones, para embeber en UsuarioDto.</summary>
+public record PersonaSimpleDto(
+    int Id,
+    string Nombres,
+    string Apellidos,
+    string Dni,
+    string Email,
+    string? Telefono,
+    string? Cargo,
     bool Activo
 );
 
@@ -17,7 +30,8 @@ public record CreatePersonaDto(
     string Dni,
     string Email,
     string? Telefono,
-    string? Cargo
+    string? Cargo,
+    List<int>? OperacionIds
 );
 
 public record UpdatePersonaDto(
@@ -27,5 +41,6 @@ public record UpdatePersonaDto(
     string Email,
     string? Telefono,
     string? Cargo,
-    bool Activo
+    bool Activo,
+    List<int>? OperacionIds
 );

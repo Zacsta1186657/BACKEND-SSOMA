@@ -74,8 +74,8 @@ public class UsuarioService(
 
     private static UsuarioDto ToDto(Usuario u) => new(
         u.Id, u.Username, u.PersonaId, u.PerfilId,
-        new PersonaDto(u.Persona.Id, u.Persona.Nombres, u.Persona.Apellidos, u.Persona.Dni, u.Persona.Email, u.Persona.Telefono, u.Persona.Cargo, u.Persona.Activo),
-        new PerfilDto(u.Perfil.Id, u.Perfil.Nombre, u.Perfil.Descripcion, u.Perfil.Activo),
+        new PersonaSimpleDto(u.Persona.Id, u.Persona.Nombres, u.Persona.Apellidos, u.Persona.Dni, u.Persona.Email, u.Persona.Telefono, u.Persona.Cargo, u.Persona.Activo),
+        new PerfilDto(u.Perfil.Id, u.Perfil.Nombre, u.Perfil.Descripcion, u.Perfil.Activo, System.Text.Json.JsonSerializer.Deserialize<List<string>>(u.Perfil.ModulosJson) ?? [], u.Perfil.PaginaInicio),
         u.Activo, u.FechaCreacion
     );
 }

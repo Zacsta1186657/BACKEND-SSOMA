@@ -1,3 +1,4 @@
+using System.Text.Json;
 using SSOMA.Application.DTOs;
 using SSOMA.Application.Interfaces;
 using SSOMA.Domain.Entities;
@@ -43,5 +44,21 @@ public class PerfilService(IPerfilRepository repo) : IPerfilService
         await repo.DeleteAsync(id);
     }
 
-    private static PerfilDto ToDto(Perfil p) => new(p.Id, p.Nombre, p.Descripcion, p.Activo);
+    public async Task<PerfilDto> SetModulosAsync(int id, SetModulosDto dto)
+    {
+        var perfil = await repo.GetByIdAsync(id)
+            ?? throw new KeyNotFoundException($"Perfil {id} no encontrado");
+        perfil.ModulosJson = JsonSerializer.Serialize(dto.Modulos);
+        perfil.PaginaInicio = dto.PaginaInicio;
+        return ToDto(await repo.UpdateAsync(perfil));
+    }
+
+    private static PerfilDto ToDto(Perfil p) => new(
+        p.Id,
+        p.Nombre,
+        p.Descripcion,
+        p.Activo,
+        JsonSerializer.Deserialize<List<string>>(p.ModulosJson) ?? [],
+        p.PaginaInicio
+    );
 }

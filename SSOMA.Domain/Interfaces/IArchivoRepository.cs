@@ -4,7 +4,7 @@ namespace SSOMA.Domain.Interfaces;
 
 public interface IArchivoRepository
 {
-    Task<IEnumerable<ArchivoItem>> GetByParentIdAsync(int? parentId, int usuarioId);
+    Task<IEnumerable<ArchivoItem>> GetByParentIdAsync(int? parentId, int usuarioId, bool incluirPrivados);
     Task<ArchivoItem?> GetByIdAsync(int id);
     Task<ArchivoItem> CreateAsync(ArchivoItem item);
     Task DeleteAsync(int id);

@@ -1,6 +1,7 @@
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
+using System.Text.Json;
 using Microsoft.Extensions.Configuration;
 using Microsoft.IdentityModel.Tokens;
 using SSOMA.Application.DTOs;
@@ -23,13 +24,16 @@ public class AuthService(IUsuarioRepository repo, IConfiguration config) : IAuth
             throw new UnauthorizedAccessException("Usuario o contraseña incorrectos");
 
         var token = GenerateToken(usuario.Id, usuario.Username, usuario.Perfil.Nombre);
+        var modulos = JsonSerializer.Deserialize<List<string>>(usuario.Perfil.ModulosJson) ?? [];
 
         return new LoginResponseDto(
             usuario.Id,
             usuario.Username,
             usuario.Perfil.Nombre,
             $"{usuario.Persona.Nombres} {usuario.Persona.Apellidos}",
-            token
+            token,
+            modulos,
+            usuario.Perfil.PaginaInicio
         );
     }
 

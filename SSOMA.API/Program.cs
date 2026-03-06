@@ -29,6 +29,7 @@ builder.Services.AddScoped<IPersonaRepository, PersonaRepository>();
 builder.Services.AddScoped<IPerfilRepository, PerfilRepository>();
 builder.Services.AddScoped<IUsuarioRepository, UsuarioRepository>();
 builder.Services.AddScoped<IArchivoRepository, ArchivoRepository>();
+builder.Services.AddScoped<IOperacionRepository, OperacionRepository>();
 
 // Services
 builder.Services.AddScoped<IAuthService, AuthService>();
@@ -36,6 +37,7 @@ builder.Services.AddScoped<IPersonaService, PersonaService>();
 builder.Services.AddScoped<IPerfilService, PerfilService>();
 builder.Services.AddScoped<IUsuarioService, UsuarioService>();
 builder.Services.AddScoped<IArchivoService, ArchivoService>();
+builder.Services.AddScoped<IOperacionService, OperacionService>();
 
 // JWT Authentication
 var jwtKey = builder.Configuration["Jwt:Key"]!;

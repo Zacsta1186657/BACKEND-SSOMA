@@ -10,3 +10,16 @@ C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Domain\obj\Debug\net8.0\refi
 C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.pdb
 C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Domain\obj\Debug\net8.0\ref\SSOMA.Domain.dll
 C:\Users\Angel\Desktop\SISTEMA-PRUEBA\BACKEND\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.csproj.AssemblyReference.cache
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\bin\Debug\net8.0\SSOMA.Domain.deps.json
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\bin\Debug\net8.0\SSOMA.Domain.dll
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\bin\Debug\net8.0\SSOMA.Domain.pdb
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.csproj.AssemblyReference.cache
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.AssemblyInfoInputs.cache
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.AssemblyInfo.cs
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.csproj.CoreCompileInputs.cache
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.sourcelink.json
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.dll
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\refint\SSOMA.Domain.dll
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\SSOMA.Domain.pdb
+C:\Users\tiass\OneDrive\Desktop\SISTEMA-SSOMA\BACKEND-SSOMA\SSOMA.Domain\obj\Debug\net8.0\ref\SSOMA.Domain.dll

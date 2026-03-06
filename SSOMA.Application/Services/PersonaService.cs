@@ -35,7 +35,12 @@ public class PersonaService(IPersonaRepository repo) : IPersonaService
             Telefono = dto.Telefono,
             Cargo = dto.Cargo,
         };
-        return ToDto(await repo.CreateAsync(persona));
+        var created = await repo.CreateAsync(persona);
+
+        if (dto.OperacionIds?.Count > 0)
+            await repo.UpdateOperacionesAsync(created.Id, dto.OperacionIds);
+
+        return ToDto(await repo.GetByIdAsync(created.Id) ?? created);
     }
 
     public async Task<PersonaDto> UpdateAsync(int id, UpdatePersonaDto dto)
@@ -51,7 +56,10 @@ public class PersonaService(IPersonaRepository repo) : IPersonaService
         persona.Cargo = dto.Cargo;
         persona.Activo = dto.Activo;
 
-        return ToDto(await repo.UpdateAsync(persona));
+        await repo.UpdateAsync(persona);
+        await repo.UpdateOperacionesAsync(id, dto.OperacionIds ?? []);
+
+        return ToDto(await repo.GetByIdAsync(id) ?? persona);
     }
 
     public async Task DeleteAsync(int id)
@@ -62,6 +70,7 @@ public class PersonaService(IPersonaRepository repo) : IPersonaService
     }
 
     private static PersonaDto ToDto(Persona p) => new(
-        p.Id, p.Nombres, p.Apellidos, p.Dni, p.Email, p.Telefono, p.Cargo, p.Activo
+        p.Id, p.Nombres, p.Apellidos, p.Dni, p.Email, p.Telefono, p.Cargo, p.Activo,
+        p.PersonaOperaciones.Select(po => new OperacionSimpleDto(po.Operacion.Id, po.Operacion.Nombre)).ToList()
     );
 }

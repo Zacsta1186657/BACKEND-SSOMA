@@ -11,13 +11,15 @@ public record ArchivoItemDto(
     DateTime FechaCreacion,
     DateTime FechaModificacion,
     int? ParentId,
-    string CreadoPor
+    string CreadoPor,
+    string Visibilidad
 );
 
-public record CreateCarpetaDto(string Nombre, int? ParentId);
+public record CreateCarpetaDto(string Nombre, int? ParentId, string? Visibilidad);
 
 public class UploadArchivoRequest
 {
     public IFormFile File { get; set; } = null!;
     public int? ParentId { get; set; }
+    public string? Visibilidad { get; set; }
 }

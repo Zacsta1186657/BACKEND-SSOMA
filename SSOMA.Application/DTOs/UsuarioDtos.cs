@@ -5,7 +5,7 @@ public record UsuarioDto(
     string Username,
     int PersonaId,
     int PerfilId,
-    PersonaDto Persona,
+    PersonaSimpleDto Persona,
     PerfilDto Perfil,
     bool Activo,
     DateTime FechaCreacion

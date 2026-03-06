@@ -7,10 +7,10 @@ namespace SSOMA.Infrastructure.Repositories;
 
 public class ArchivoRepository(AppDbContext db) : IArchivoRepository
 {
-    public async Task<IEnumerable<ArchivoItem>> GetByParentIdAsync(int? parentId, int usuarioId) =>
+    public async Task<IEnumerable<ArchivoItem>> GetByParentIdAsync(int? parentId, int usuarioId, bool incluirPrivados) =>
         await db.Archivos
             .Include(a => a.CreadoPor)
-            .Where(a => a.ParentId == parentId)
+            .Where(a => a.ParentId == parentId && (incluirPrivados || a.Visibilidad == "publico"))
             .OrderBy(a => a.Tipo).ThenBy(a => a.Nombre)
             .ToListAsync();
 
@@ -26,7 +26,6 @@ public class ArchivoRepository(AppDbContext db) : IArchivoRepository
 
     public async Task DeleteAsync(int id)
     {
-        // Delete all descendants first
         var descendants = await GetDescendantsAsync(id);
         db.Archivos.RemoveRange(descendants);
         var item = await db.Archivos.FindAsync(id);

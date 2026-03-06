@@ -14,4 +14,5 @@ public class Persona
 
     // Navigation
     public Usuario? Usuario { get; set; }
+    public ICollection<PersonaOperacion> PersonaOperaciones { get; set; } = new List<PersonaOperacion>();
 }

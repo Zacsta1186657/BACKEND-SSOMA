@@ -43,4 +43,13 @@ public class PerfilesController(IPerfilService service) : ControllerBase
         try { await service.DeleteAsync(id); return NoContent(); }
         catch (KeyNotFoundException ex) { return NotFound(new { message = ex.Message }); }
     }
+
+    /// <summary>Configura los módulos visibles y la página de inicio de un perfil.</summary>
+    [HttpPut("{id:int}/modulos")]
+    [Authorize(Roles = "ADMIN")]
+    public async Task<IActionResult> SetModulos(int id, [FromBody] SetModulosDto dto)
+    {
+        try { return Ok(await service.SetModulosAsync(id, dto)); }
+        catch (KeyNotFoundException ex) { return NotFound(new { message = ex.Message }); }
+    }
 }

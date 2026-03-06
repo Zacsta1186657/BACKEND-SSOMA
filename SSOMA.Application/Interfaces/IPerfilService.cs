@@ -9,4 +9,5 @@ public interface IPerfilService
     Task<PerfilDto> CreateAsync(CreatePerfilDto dto);
     Task<PerfilDto> UpdateAsync(int id, UpdatePerfilDto dto);
     Task DeleteAsync(int id);
+    Task<PerfilDto> SetModulosAsync(int id, SetModulosDto dto);
 }

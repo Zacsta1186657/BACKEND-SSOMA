@@ -8,6 +8,12 @@ public class Perfil
     public DateTime FechaCreacion { get; set; } = DateTime.UtcNow;
     public bool Activo { get; set; } = true;
 
+    /// <summary>Claves de módulos permitidos, almacenadas como JSON. Ej: ["dashboard","archivos"]</summary>
+    public string ModulosJson { get; set; } = "[]";
+
+    /// <summary>Ruta a la que se redirige tras el login. Ej: "/dashboard"</summary>
+    public string PaginaInicio { get; set; } = "/dashboard";
+
     // Navigation
     public ICollection<Usuario> Usuarios { get; set; } = new List<Usuario>();
 }

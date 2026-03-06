@@ -8,6 +8,7 @@ public class ArchivoItem
     public string? Extension { get; set; }
     public long? Tamanio { get; set; }
     public string? RutaFisica { get; set; }
+    public string Visibilidad { get; set; } = "publico"; // "publico" | "privado"
     public DateTime FechaCreacion { get; set; } = DateTime.UtcNow;
     public DateTime FechaModificacion { get; set; } = DateTime.UtcNow;
 
